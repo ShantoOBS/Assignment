@@ -1,16 +1,54 @@
-# React + Vite
+<h1>Eudika Frontend Interview Task</h1>
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+<p>Completed frontend task built with <strong>React</strong>, <strong>TypeScript</strong>, and <strong>Tailwind CSS</strong>. Deployed to Vercel.</p>
 
-Currently, two official plugins are available:
+<h2>📸 Preview</h2>
+<p>Screenshot:</p>
+<img src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/screenshot.jpg" alt="Project Preview" width="700">
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+<h2>🚀 Live Demo</h2>
+<p><a href="https://assignment-jade-mu.vercel.app/" target="_blank">🔗 View on Vercel</a></p>
 
-## React Compiler
+<h2>💡 Features</h2>
+<ul>
+  <li>Built with React + TypeScript</li>
+  <li>Styling with Tailwind CSS (utility-first)</li>
+  <li>Responsive and accessible components</li>
+  <li>Deployed on Vercel with automatic CI</li>
+</ul>
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+<h2>📦 Project Setup (local)</h2>
+<p>Run these commands in the project root:</p>
+<pre><code># install dependencies
+npm install
 
-## Expanding the ESLint configuration
+# start dev server (Vite / CRA)
+npm run dev
+# or for Create React App:
+# npm start
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+# build for production
+npm run build
+</code></pre>
+
+<h2>🔧 Notes on Tailwind + TypeScript</h2>
+<ul>
+  <li>Tailwind is configured via <code>tailwind.config.cjs</code> (or <code>.js</code> depending on setup).</li>
+  <li>Ensure PostCSS is installed and configured if using a custom setup.</li>
+  <li>TypeScript types live in <code>tsconfig.json</code>.</li>
+</ul>
+
+<h2>📂 How to Deploy</h2>
+<ul>
+  <li>Push code to GitHub.</li>
+  <li>Create a new project on Vercel and link your GitHub repo.</li>
+  <li>Set build command to <code>npm run build</code> and output directory to <code>dist</code> (for Vite) or <code>build</code> (for CRA).</li>
+</ul>
+
+<h2>🙌 Acknowledgment</h2>
+<p>Thanks to <strong>Eudika</strong> for the challenge.</p>
+
+<h3>🧑‍💻 Author</h3>
+<p><strong>Shanta Shil</strong></p>
+<p>Repo: <a href="https://github.com/YOUR_USERNAME/YOUR_REPO" target="_blank">https://github.com/YOUR_USERNAME/YOUR_REPO</a></p>
+<p>Live: <a href="https://assignment-jade-mu.vercel.app/" target="_blank">https://YOUR_VERCEL_URL.vercel.app</a></p>
